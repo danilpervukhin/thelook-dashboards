@@ -1,4 +1,4 @@
-# TheLook E-commerce Performance Dashboards
+# E-commerce Sales Dashboard (Looker Studio + BigQuery)
 
 An interactive 3-page sales dashboard built in **Looker Studio** on top of **Google BigQuery**, using the public [TheLook e-commerce dataset](https://console.cloud.google.com/marketplace/product/bigquery-public-data/thelook-ecommerce). A Tableau version built on the same data is coming next.
 
@@ -72,7 +72,7 @@ Metric definitions and formulas are in **[kpi-definitions.md](kpi-definitions.md
 ## Repository structure
 
 ```
-thelook-dashboards/
+ecommerce-sales-dashboard/
 ├── README.md
 ├── kpi-definitions.md          # revenue rule + every calculated field
 ├── looker-studio/
@@ -90,7 +90,7 @@ Google BigQuery (SQL) · Looker Studio · TheLook e-commerce public dataset
 
 ## Related project
 
-[thelook-ecommerce-sql-analysis](https://github.com/danilpervukhin/thelook-ecommerce-sql-analysis): an exploratory SQL analysis of the same dataset in BigQuery.
+[ecommerce-sql-analysis](https://github.com/danilpervukhin/ecommerce-sql-analysis): an exploratory SQL analysis of the same dataset in BigQuery.
 
 ---
 
