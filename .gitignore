@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Office lock files
+~$*
+
+# Python / Jupyter (if notebooks are added later)
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Secrets / credentials - never commit
+.env
+*.pem
+*service-account*.json
+credentials*.json
+
+# Tableau: large data extracts and backups
+# (keep .twb / .twbx workbooks; extracts can exceed GitHub's 100 MB limit)
+*.hyper
+*.tde
+*.twbr
+Bookmarks/
+Logs/
