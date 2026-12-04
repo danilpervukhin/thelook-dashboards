@@ -76,7 +76,7 @@ thelook-dashboards/
 ├── README.md
 ├── kpi-definitions.md          # revenue rule + every calculated field
 ├── looker-studio/
-│   ├── README.md               # data source setup, report layout, design system
+│   ├── README.md               # data source setup + validation
 │   └── sql/
 │       └── thelook_order_items.sql
 ├── screenshots/                # full-resolution page captures
